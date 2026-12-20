@@ -3,10 +3,11 @@
 This checklist records information required before production implementation. Do not invent missing business facts.
 
 ## Restaurant identity
-- [ ] Official restaurant name and spelling
-- [ ] Confirmed street address and map pin
-- [ ] Opening days and hours
-- [ ] Public phone and WhatsApp number
+- [x] Official restaurant name and spelling: CLUKY'S
+- [x] Confirmed street address: 6 Rue El Kadi Lass, Maârif, Casablanca 20250 (map pin still needed)
+- [x] Opening days and hours: daily, 10:00–02:30
+- [x] Public landline phone: +212 522 25 27 01
+- [ ] Confirm whether the existing WhatsApp number is still correct
 - [ ] Approved logo, brand colors and photography
 
 ## Ordering and delivery
