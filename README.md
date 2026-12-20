@@ -1,6 +1,6 @@
-# Clukiz — Restaurant ordering experience
+# CLUKY'S — Restaurant ordering experience
 
-A mobile-first storefront prototype for Clukiz, Casablanca.
+A mobile-first storefront prototype for CLUKY'S, Casablanca.
 
 ## Implemented in the current frontend milestone
 - Premium responsive landing page with branded visual system
@@ -9,7 +9,7 @@ A mobile-first storefront prototype for Clukiz, Casablanca.
 - Delivery or takeaway selection
 - Table reservation request form
 - WhatsApp handoff for order and reservation requests to the client number
-- Direct phone and WhatsApp contact
+- Direct landline phone and separate WhatsApp contact
 - Basic SEO/social metadata, favicon, reduced-motion and keyboard-focus styling
 - GitHub Actions JavaScript syntax check
 
@@ -17,10 +17,10 @@ A mobile-first storefront prototype for Clukiz, Casablanca.
 This is still a frontend prototype, not the complete $1,500 restaurant operations platform.
 - Orders and reservations are currently handed off to WhatsApp; they are not stored in a database.
 - There is no authenticated admin dashboard, order management, reservation management, kitchen workflow, push notification service, or live order tracking yet.
-- Delivery zones, delivery charges, business address, opening hours, reservation rules, and final service policies must be confirmed.
+- Delivery zones, delivery charges, reservation rules, and final service policies must be confirmed.
 - The menu prices are the supplied base prices. Option-specific price differences have not been invented.
 - Product photography is temporary stock imagery and must be replaced with client-approved photos.
-- The current WhatsApp destination is configured in `app.js` and the contact links in `index.html`.
+- The WhatsApp destination remains separately configured in `app.js`; the public landline, address and opening hours are displayed in the footer.
 
 ## Local preview
 Open `index.html` in a browser. No build step is needed for this frontend milestone.
