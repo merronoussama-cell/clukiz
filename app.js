@@ -9,7 +9,8 @@ const products=[
 {id:8,name:"Milkshake vanille / chocolat",category:"drinks",price:42,desc:"Lait frappé onctueux et crème.",image:"https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=700&q=85",tag:"SWEET MOMENT",options:[{label:"Parfum",values:["Vanille","Chocolat"]},{label:"Crème",values:["Avec crème","Sans crème"]}]},
 {id:9,name:"Cheesecake caramel",category:"drinks",price:45,desc:"Une part fraîche, nappée de caramel.",image:"https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=700&q=85",tag:"SWEET ENDING",options:[]}
 ];
-const WHATSAPP_NUMBER="REPLACE_WITH_CLIENT_WHATSAPP_NUMBER";\nconst state={cart:[],category:"all",selected:null,choices:[],orderType:"delivery"};
+const WHATSAPP_NUMBER="REPLACE_WITH_CLIENT_WHATSAPP_NUMBER";
+const state={cart:[],category:"all",selected:null,choices:[],orderType:"delivery"};
 const $=s=>document.querySelector(s);
 const money=n=>n+" MAD";
 function renderMenu(){const list=products.filter(p=>state.category==="all"||p.category===state.category);$("#menuGrid").innerHTML=list.map(p=>`<article class="food-card"><div class="food-image"><img loading="lazy" src="${p.image}" alt="${p.name}"><span class="food-tag">${p.tag}</span></div><div class="food-info"><div class="food-top"><h3>${p.name}</h3><span class="food-price">${money(p.price)}</span></div><p>${p.desc}</p><div class="food-bottom"><button class="customize-link" data-custom="${p.id}">${p.options.length?"PERSONNALISER ↗":"DÉCOUVRIR ↗"}</button><button class="add-btn" data-add="${p.id}" aria-label="Ajouter ${p.name}">+</button></div></div></article>`).join("");}
