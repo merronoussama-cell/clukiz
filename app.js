@@ -9,7 +9,7 @@ const products=[
 {id:8,name:"Milkshake vanille / chocolat",category:"drinks",price:42,desc:"Lait frappé onctueux et crème.",image:"https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=700&q=85",tag:"SWEET MOMENT",options:[{label:"Parfum",values:["Vanille","Chocolat"]},{label:"Crème",values:["Avec crème","Sans crème"]}]},
 {id:9,name:"Cheesecake caramel",category:"drinks",price:45,desc:"Une part fraîche, nappée de caramel.",image:"https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=700&q=85",tag:"SWEET ENDING",options:[]}
 ];
-const WHATSAPP_NUMBER="212638223430";
+const WHATSAPP_NUMBER="212522252701";
 const state={cart:[],category:"all",selected:null,choices:[],orderType:"delivery"};
 const $=s=>document.querySelector(s);
 const money=n=>n+" MAD";
