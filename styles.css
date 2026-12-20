@@ -8,3 +8,6 @@
 button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--orange);outline-offset:3px}
 @media(max-width:620px){.reserve-button{display:none}.strip-actions{align-items:stretch;flex-direction:column;max-width:250px}.whatsapp-float{right:12px;bottom:12px;padding:8px 12px 8px 8px}.order-strip .btn{margin-top:0}.order-strip .strip-actions{margin-top:25px}.footer-contact a{font-size:11px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+.promise-row{padding:26px 10%;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;background:#ebe5d8;border-top:1px solid #e2dbce;border-bottom:1px solid #e2dbce}.promise-row>div{display:grid;grid-template-columns:35px 1fr;column-gap:10px;align-items:center}.promise-row>div>span{grid-row:span 2;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--orange);font-size:16px}.promise-row b{font:700 11px var(--display)}.promise-row small{font-size:9px;color:var(--muted);margin-top:3px}
+@media(max-width:620px){.promise-row{padding:20px 7%;grid-template-columns:1fr;gap:15px}.promise-row>div{grid-template-columns:31px 1fr}.promise-row>div>span{width:29px;height:29px}}
